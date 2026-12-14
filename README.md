@@ -2,6 +2,8 @@
 
 **Date:** Fall 2021
 
+**Course:** Advanced Fluid Mechanics Course (Prof. Kayvan Sadeghy, University of Tehran)
+
 Numerical solution of the Blasius boundary layer equation and linear stability analysis of the resulting velocity profile.
 
 ## What's in the Notebook
