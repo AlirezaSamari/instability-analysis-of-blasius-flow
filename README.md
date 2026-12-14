@@ -14,7 +14,8 @@ Numerical solution of the Blasius boundary layer equation and linear stability a
 ## Key Results
 
 - **Jordinson (1971) Benchmark** ($Re_{\delta^{\ast}} = 998,\ \alpha\delta^{\ast} = 0.308$): $c = 0.364121 + 0.007963i$
-- **Critical Reynolds Number:** $Re_{\delta^{\ast},\,\text{cr}} \approx 519.1$, $\alpha\delta^{\ast}_{\text{cr}} \approx 0.3038$, $c_r \approx 0.3966$
+- **Critical Point ($\delta^{\ast}$ scaling):** $Re_{\delta^{\ast},\,\text{cr}} = 519.06$, $\alpha\delta^{\ast}_{\text{cr}} = 0.3038$, $c_r = 0.3966$
+- **Critical Point ($\delta$ scaling):** $Re_{\delta,\,\text{cr}} = 301.64$ ($Re_{x,\,\text{cr}} \approx 9.10 \times 10^4$), $\alpha\delta_{\text{cr}} = 0.1765$
 
 ## Requirements
 - Python 3
